@@ -1,0 +1,65 @@
+ 
+:root { /* ortak renk */
+    --ana-renk: #2c3e50;
+    --yardimci-renk: #326485;
+    --arka-plan: #f4f6f9;
+    --yazi-rengi: #333;
+}
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: var(--arka-plan);
+    color: var(--yazi-rengi);
+}
+
+
+header {
+    background-color: var(--ana-renk);
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    
+}
+header h3{
+    font-family: 'Times New Roman', Times, serif;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 32px;
+}
+
+header p {
+    margin: 5px 0 0 0;
+    font-size: 16px;
+}
+
+section {
+    max-width: 970px;
+    margin:5px auto;
+}
+
+section {
+    background-color: rgba(190, 145, 115, 0.822);
+    padding: 20px;
+    border-radius: 8px;
+}
+body > section {
+    border-left: 5px solid var(--yardimci-renk);
+}
+h2 + p {
+    font-weight: bold;
+}
+ul li:nth-child(even) {
+    color: var(--yardimci-renk);
+}
+
+a[href^="mailto"]{
+    color: var(--yardimci-renk);
+    font-weight:lighter;
+}
+
+a[href^="#"]{
+    color:var(--yardimci-renk) ;
+    font-weight: lighter;
+}
